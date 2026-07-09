@@ -28,7 +28,7 @@ class _TestsHubState extends State<TestsHub> {
   selectedIndex: 1,
   onDestinationSelected: (index) {
     if (index == 0) {
-      Navigator.pushReplacement(context,MaterialPageRoute(builder: (context) => HomePage( userName: user["firstName"],),),
+      Navigator.pushReplacement(context,MaterialPageRoute(builder: (context) => HomePage(userName: null,),),
       );}
     
     if (index == 2) {
